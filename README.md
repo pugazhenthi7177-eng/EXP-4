@@ -2,7 +2,7 @@
 
 | **Name:** |PUGAZHENTHI S | **Reg. No.:** | 26012348 |
 |---|---|---|---|
-| **Date:** | 30/11/2026| **Batch / Section:** | |
+| **Date:** | 30/11/2026| **Batch / Section:** |260DJ150|
 
 ---
 
